@@ -23,6 +23,7 @@ A modern and responsive **To-Do List** built with **HTML, CSS, and JavaScript**.
 
 > ![To-Do List Screenshot](screenshot.png)
 
+
 ## 🚀 Getting Started
 
 1. Clone the repository
@@ -35,6 +36,7 @@ git clone https://github.com/buildwith-nandini/To-Do-List.git
 
 3. Run `index.html` in your browser.
 
+
 ## 📂 Project Structure
 
 ```
@@ -45,6 +47,8 @@ Todo-List/
 │── images
 └── README.md
 ```
+## Live-Demo
+https://buildwith-nandini.github.io/To-Do-List/
 
 ## 🎯 Future Enhancements
 
