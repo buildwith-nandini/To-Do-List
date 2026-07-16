@@ -21,7 +21,7 @@ A modern and responsive **To-Do List** built with **HTML, CSS, and JavaScript**.
 
 ## 📸 Screenshot
 
-> Add a screenshot of the application here.
+> ![To-Do List Screenshot](screenshot.png)
 
 ## 🚀 Getting Started
 
